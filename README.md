@@ -47,9 +47,6 @@ Amazon-Clone/
 1. Download or clone the repository  
 git clone https://github.com/your-username/amazon-clone.git
 
-yaml
-Copy code
-
 2. Open the folder  
 3. Double-click **`index.html`**  
 4. View the project in your browser 🌐
